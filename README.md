@@ -7,7 +7,7 @@ A production-style payment gateway built with **Java 26, Spring Boot 4.1, Postgr
 - **Payments:** Authorize and capture card payments through Stripe.
 - **Refunds:** Support full and partial refunds.
 - **Transactions:** Track payment and refund transactions.
-- **Merchants:** Register, update, and suspend merchants.
+- **Merchants:** Register, update, and suspend merchant
 - **Customers:** Manage customer profiles and tokenized payment methods.
 - **Reconciliation:** Reconcile merchant transactions against gateway records.
 - **Webhooks:** Process Stripe events and deliver notifications to merchants.
