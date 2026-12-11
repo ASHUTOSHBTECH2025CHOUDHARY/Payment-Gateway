@@ -4,7 +4,7 @@ A production-style payment gateway built with **Java 26, Spring Boot 4.1, Postgr
 
 ## Features
 
-- **Payments:** Authorize and capture card payments through Stripe.
+- **Payments:** Authorize and capture card payments through Stripe.card pa
 - **Refunds:** Support full and partial refunds.
 - **Transactions:** Track payment and refund transactions.
 - **Merchants:** Register, update, and suspend merchant
